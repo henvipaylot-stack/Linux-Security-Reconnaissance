@@ -1,0 +1,5 @@
+*.pcap
+*.pcapng
+.env
+*.log
+.DS_Store
